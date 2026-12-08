@@ -130,7 +130,6 @@ button { font: inherit; }
     align-items: start;
     padding-block: clamp(26px, 3.2vw, 44px) clamp(48px, 5.6vw, 80px);
 }
-}
 
 .hero-title__script {
     display: block;
@@ -317,4 +316,94 @@ button { font: inherit; }
     margin: 0;
     font-size: 15px;
     color: #3F3F3F;
+}
+    justify-content: space-between;
+    align-items: baseline;
+    max-width: 290px;
+    margin-bottom: 14px;
+    font-size: 18px;
+{
+     .swatches 
+    display: flex;
+    gap: 12px;
+    margin-bottom: clamp(20px, 2.4vw, 30px);
+}
+
+.swatch {
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 50%;
+    cursor: pointer;
+}
+.swatch--blush { background: var(--blush); }
+.swatch--black { background: #111111; }
+.swatch--brown { background: var(--brown); }
+.swatch[aria-pressed="true"] {
+    box-shadow: 0 0 0 2px var(--cream), 0 0 0 3px #8C8C8C;
+}
+
+.quantity-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+.quantity-row label { font-size: 18px; }
+.quantity-row input {
+    width: 72px;
+    height: 42px;
+    border: 1px solid #CFC7B5;
+    border-radius: 4px;
+    background: transparent;
+    font-family: var(--serif);
+    font-size: 18px;
+    text-align: center;
+    color: var(--ink);
+}
+
+.add-to-bag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 300px;
+    min-height: 54px;
+    border: 0;
+    border-radius: 4px;
+    background: var(--stone);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 24px;
+    letter-spacing: 0.02em;
+    cursor: pointer;
+    transition: background: (0.2s) ease;
+}
+.add-to-bag:hover { background: var(--stone-dark); }
+
+.bag-status {
+    min-height: 1.2em;
+    margin: 10px 0 0;
+    font-size: 16px;
+    color: #5B5B5B;
+}
+
+.product-tabs { margin-top: clamp(30px, 3.6vw, 46px); }
+
+.tab-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 26px;
+    margin-bottom: 16px;
+}
+.tab-button {
+    padding: 0 0 6px;
+    border: 0;
+    border-bottom: 1px solid transparent;
+    background: none;
+    font-family: var(--serif);
+    font-size: clamp(20px, 1.8vw, 23px);
+    color: #8A8A8A;
+    cursor: pointer;
 }
