@@ -182,35 +182,35 @@ button, input {
   padding-top: 8px;
 }
 
-.shop-look > h2 {
-  margin-bottom: 24px;
+
+/* FIX: Remove tiny white lines between Shop The Look photos */
+
+.shop-look {
+  width: 100%;
+  overflow: hidden;
 }
 
-
-/* HOME BOTTOM PHOTOS - NO GAPS */
-
 .look-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
   gap: 0 !important;
-  column-gap: 0 !important;
-  row-gap: 0 !important;
   width: 100%;
-  margin: 0;
-  padding: 0;
-  line-height: 0;
+  overflow: hidden;
+  font-size: 0;
 }
 
 .look-grid img {
-  display: block;
-  width: 100%;
-  max-width: none;
+  display: block !important;
+  width: calc(100% + 2px) !important;
+  max-width: none !important;
   height: clamp(180px, 31vw, 430px);
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
   object-fit: cover;
-  margin: 0;
-  padding: 0;
-  border: 0;
 }
+
+
 
 /* ABOUT PAGE */
 
