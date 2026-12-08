@@ -167,6 +167,10 @@ button, input {
   height: clamp(95px, 13vw, 180px);
   object-fit: contain;
 }
+/* Make Cora sunglasses bigger */
+.featured-product:first-child img {
+  transform: scale(1.9);
+}
 
 .featured-product span {
   font-size: clamp(13px, 1.4vw, 18px);
@@ -432,9 +436,6 @@ button, input {
   line-height: 1.4;
 }
 
-.product-teasers a:first-child img {
-    transform: scale(1.9);
-}
 
 .details-list {
   display: grid;
