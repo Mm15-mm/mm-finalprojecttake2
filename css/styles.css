@@ -185,6 +185,32 @@ button, input {
 
 /* FIX: Remove tiny white lines between Shop The Look photos */
 
+.shop-look {
+  width: 100%;
+  overflow: hidden;
+}
+
+.look-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 0 !important;
+  width: 100%;
+  overflow: hidden;
+  font-size: 0;
+}
+
+.look-grid img {
+  display: block !important;
+  width: calc(100% + 2px) !important;
+  max-width: none !important;
+  height: clamp(180px, 31vw, 430px);
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  object-fit: cover;
+}
+
+
 
 /* ABOUT PAGE */
 
@@ -694,53 +720,74 @@ button, input {
     margin: 0;
 }
 
+/* QUESTIONS AND ANSWERS */
 
-/* FINAL HOME PHOTO STRIP FIX */
-
-.shop-look,
-.shop-look .look-grid {
-    width: 100% !important;
-    max-width: none !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    overflow: hidden !important;
+.qa-section {
+    width: 100%;
+    margin-top: 28px;
+    padding: 20px;
+    background: #fff9eb;
+    color: #171512;
+    font-family: "Playfair Display", Georgia, serif;
 }
 
-.shop-look .look-grid {
-    display: grid !important;
-    grid-template-columns: repeat(4, 1fr) !important;
-    gap: 0 !important;
-    column-gap: 0 !important;
-    row-gap: 0 !important;
-    font-size: 0 !important;
-    line-height: 0 !important;
+.qa-section h2 {
+    font-size: 27px;
+    font-weight: 400;
+    margin: 0 0 18px;
 }
 
-.shop-look .look-grid img {
-    display: block !important;
-    width: 100% !important;
-    max-width: none !important;
-    height: 31vw !important;
-    min-height: 220px;
-    margin: 0 !important;
-    padding: 0 !important;
-    border: none !important;
-    object-fit: cover !important;
+.qa-tabs {
+    display: flex;
+    gap: 30px;
+    border-bottom: 1px solid #d9d1bd;
+    margin-bottom: 18px;
 }
 
-/* First photo: fill the left edge */
-.shop-look .look-grid img:first-child {
-    object-position: 65% center !important;
-    transform: scale(1.04);
+.qa-tab {
+    background: transparent;
+    color: #858078;
+    border: none;
+    padding: 10px 4px;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 19px;
+    cursor: pointer;
 }
 
-/* Remove spacing around the photo strip */
-.shop-look {
-    line-height: 0 !important;
+.qa-tab.active {
+    color: #171512;
+    border-bottom: 2px solid #a9965d;
 }
 
-.shop-look h2 {
-    line-height: 1.2;
+.qa-tab:hover {
+    color: #a9965d;
+}
+
+.qa-panel[hidden] {
+    display: none !important;
+}
+
+.qa-item {
+    padding: 12px 0;
+    border-bottom: 1px solid #e5dece;
+}
+
+.qa-item h3 {
+    font-size: 17px;
+    font-weight: 400;
+    margin: 0;
+}
+
+.qa-item p {
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 8px 0 0;
+    color: #716b60;
+}
+
+.qa-tab:focus-visible {
+    outline: 2px solid #a9965d;
+    outline-offset: 3px;
 }
 
 
