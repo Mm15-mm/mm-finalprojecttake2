@@ -1,111 +1,169 @@
-                         alt="Smiling model wearing Cora sunglasses and a white top">
-                    <img src="images/product-6.jpg" width="247" height="266"
-                         alt="Close-up of the chain-link temple on Cora sunglasses with gold hoop earrings">
-                </div>
-            </div>
 
-            <div class="product-info">
-                <h1 id="product-heading">Cora Sunglasses</h1>
-                <p class="price">$169.99</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cora Sunglasses | Kendra's Eyes</title>
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
 
-                <div class="option-row">
-                    <span>Color</span>
-                    <span id="color-name">Yellow Gold</span>
-                </div>
-                <div class="swatches" role="group" aria-label="Lens tint">
-                    <button class="swatch swatch--blush" type="button" aria-label="Blush" aria-pressed="true" data-color="#E3BCAF"></button>
-                    <button class="swatch swatch--black" type="button" aria-label="Black" aria-pressed="false" data-color="#111111"></button>
-                    <button class="swatch swatch--brown" type="button" aria-label="Brown" aria-pressed="false" data-color="#614438"></button>
-                </div>
+<header class="site-header">
+  <a class="brand-mark" href="index.html">
+    <img src="images/logo.png" alt="Kendra's Eyes logo">
+  </a>
 
-                <div class="quantity-row">
-                    <label for="quantity">Quantity</label>
-                    <input id="quantity" type="number" value="1" min="1" max="10" inputmode="numeric" required>
-                </div>
+  <nav class="main-nav">
+    <a href="index.html">Home</a>
+    <a href="product.html" aria-current="page">Jewelry</a>
+    <a href="product.html">New</a>
+    <a href="product.html">Fine Jewelry</a>
+    <a href="product.html">Sale</a>
+    <a href="about.html">About Us</a>
+  </nav>
+</header>
 
-                <button class="add-to-bag" type="button" data-add-to-bag>Add to Bag</button>
-                <p class="bag-status" role="status" data-bag-status></p>
+<main>
 
-                <div class="product-tabs">
-                    <div class="tab-buttons" role="tablist" aria-label="Product information">
-                        <button class="tab-button tab-active" type="button" id="tab-notes" role="tab"
-                                aria-selected="true" aria-controls="panel-notes" data-tab="panel-notes">Designer’s Notes</button>
-                        <button class="tab-button" type="button" id="tab-details" role="tab"
-                                aria-selected="false" aria-controls="panel-details" data-tab="panel-details">Details</button>
-                    </div>
-                    <div class="tab-panel" id="panel-notes" role="tabpanel" aria-labelledby="tab-notes" tabindex="0">
-                        <p>Elegant yet edgy, our Cora sunglasses are ready to be your new go-to navigators. Each temple offers a unique (and oh-so-chic!) take on our Elisa silhouette, showcased in the style of link-and-chain jewelry. Complete with delicately etched metal detailing and gradient-tinted lenses, these shades are sure to have all eyes on you.</p>
-                    </div>
-                    <div class="tab-panel" id="panel-details" role="tabpanel" aria-labelledby="tab-details" tabindex="0" hidden>
-                        <dl class="details-list">
-                            <div><dt>Frame Material</dt><dd>Stainless Steel</dd></div>
-                            <div><dt>Lens Material</dt><dd>Plastic</dd></div>
-                            <div><dt>Lens Color</dt><dd>Gradient Brown</dd></div>
-                            <div><dt>Silhouette</dt><dd>Tear Drop</dd></div>
-                            <div><dt>Measurements</dt><dd>61mm Eye Size, 16mm Bridge, 140mm Temple</dd></div>
-                            <div><dt>Marketing Size</dt><dd>XL</dd></div>
-                            <div><dt>UV Protection</dt><dd>100% UV</dd></div>
-                        </dl>
-                    </div>
-                </div>
+  <section class="product-layout page-width">
 
-                <div class="faq">
-                    <h2 class="faq-heading">Frequently Asked Questions</h2>
-                    <div class="faq-list">
-                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-1">Do the Cora sunglasses offer UV protection?</button>
-                        <div class="faq-answer" id="faq-1">
-                            <p>Yes. Every pair is fitted with lenses that block 100% of UVA and UVB rays.</p>
-                        </div>
-                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-2">How do I care for my sunglasses?</button>
-                        <div class="faq-answer" id="faq-2">
-                            <p>Wipe the lenses with the included microfiber cloth and store your pair in its case when you’re not wearing it. Avoid harsh cleaners on the frames and lenses.</p>
-                        </div>
-                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-3">What is the return policy?</button>
-                        <div class="faq-answer" id="faq-3">
-                            <p>Unworn sunglasses in their original packaging can be returned within 30 days of delivery. Reach out through the contact form on our About Us page and our team will help.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
+    <!-- SIX PRODUCT PHOTOS -->
+    <div class="product-gallery">
 
-        <section class="bag-bar" aria-label="Quick purchase">
-            <div class="bag-bar-inner">
-                <img class="bag-bar-thumb" src="images/product-thumb.jpg" width="71" height="58" alt="">
-                <div class="bag-bar-title">
-                    <span class="name">Cora Sunglasses</span>
-                    <span class="price">$169.99</span>
-                </div>
-                <div class="bag-bar-color">
-                    <span>Color</span>
-                    <span class="bag-dot" data-bag-dot aria-hidden="true"></span>
-                </div>
-                <button class="add-to-bag" type="button" data-add-to-bag>Add to Bag</button>
-            </div>
-        </section>
-    </main>
+      <img src="images/product-1.jpg" alt="Cora sunglasses front view">
+      <img src="images/product-2.jpg" alt="Model wearing Cora sunglasses">
 
-    <footer class="site-footer">
-        <div class="footer-inner">
-            <a class="brand" href="index.html">
-                <img src="images/logo.png" alt="Kendra Scott home" width="48" height="48">
-            </a>
-            <nav class="main-nav" aria-label="Footer navigation">
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="product.html">Jewelry</a></li>
-                    <li><a href="index.html#new-perspectives">New</a></li>
-                    <li><a href="product.html">Fine Jewelry</a></li>
-                    <li><a href="product.html">Sale</a></li>
-                    <li><a href="about.html">About Us</a></li>
-                </ul>
-            </nav>
-            <span class="footer-spacer" aria-hidden="true"></span>
-        </div>
-    </footer>
+      <img src="images/product-3.jpg" alt="Cora sunglasses detail">
+      <img src="images/product-4.jpg" alt="Model wearing Cora sunglasses">
 
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
-    <script src="js/script.js" defer></script>
+      <img src="images/product-5.jpg" alt="Cora sunglasses front view">
+      <img src="images/product-6.jpg" alt="Sunglasses chain detail">
+
+    </div>
+
+    <!-- PRODUCT INFORMATION -->
+    <aside class="product-info">
+
+      <h1>Cora Sunglasses</h1>
+
+      <p class="price">$169.99</p>
+
+      <div class="color-choice">
+        <span>Color</span>
+        <span>Yellow Gold</span>
+      </div>
+
+      <div class="swatches">
+        <button class="swatch swatch-rose" type="button" aria-label="Rose"></button>
+        <button class="swatch swatch-black" type="button" aria-label="Black"></button>
+        <button class="swatch swatch-brown" type="button" aria-label="Brown"></button>
+      </div>
+
+      <form id="cart-form">
+
+        <label for="quantity">Quantity</label>
+
+        <input
+          id="quantity"
+          name="quantity"
+          type="number"
+          min="1"
+          max="99"
+          value="1"
+          required>
+
+        <button class="button add-button" type="submit">
+          Add to Bag
+        </button>
+
+        <p id="cart-status" role="status" aria-live="polite">
+          Bag: 0 items
+        </p>
+
+      </form>
+
+      <h2>Designer's Notes</h2>
+
+      <p>
+        Elegant yet edgy, our Cora sunglasses are ready to be
+        your new go-to navigators. Delicately detailed metal
+        accents and gradient-tinted lenses make this pair a
+        standout addition to your collection.
+      </p>
+
+      <h2>Details</h2>
+
+      <dl class="details-list">
+
+        <dt>Frame Material</dt>
+        <dd>Stainless Steel</dd>
+
+        <dt>Lens Material</dt>
+        <dd>Plastic</dd>
+
+        <dt>Lens Color</dt>
+        <dd>Gradient Brown</dd>
+
+        <dt>Silhouette</dt>
+        <dd>Tear Drop</dd>
+
+        <dt>Measurements</dt>
+        <dd>61mm Eye Size, 16mm Bridge, 140mm Temple</dd>
+
+        <dt>Marketing Size</dt>
+        <dd>XL</dd>
+
+        <dt>UV Protection</dt>
+        <dd>100% UV</dd>
+
+      </dl>
+
+    </aside>
+
+  </section>
+
+  <!-- SMALL BOTTOM PRODUCT PHOTO AND SHOPPING BAR -->
+  <section class="product-bottom-bar">
+
+    <img src="images/product-7.jpg" alt="Cora sunglasses thumbnail">
+
+    <div>
+      <strong>Cora Sunglasses</strong>
+      <span>$169.99</span>
+    </div>
+
+    <span class="bottom-color">
+      Color
+      <i class="swatch swatch-rose"></i>
+    </span>
+
+    <button class="button bottom-add" id="bottom-add" type="button">
+      Add to Bag
+    </button>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+
+  <a class="brand-mark" href="index.html">
+    <img src="images/logo.png" alt="Kendra's Eyes">
+  </a>
+
+  <nav class="footer-nav">
+    <a href="index.html">Home</a>
+    <a href="product.html">Jewelry</a>
+    <a href="product.html">New</a>
+    <a href="product.html">Fine Jewelry</a>
+    <a href="product.html">Sale</a>
+    <a href="about.html">About Us</a>
+  </nav>
+
+</footer>
+
+<script src="js/script.js" defer></script>
 </body>
 </html>
