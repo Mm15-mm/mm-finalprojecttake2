@@ -169,7 +169,7 @@ button, input {
 }
 /* Make Cora sunglasses bigger */
 .featured-product:first-child img {
-  transform: scale(1.9);
+  transform: scale(1.7);
 }
 
 .featured-product span {
@@ -685,4 +685,21 @@ button, input {
     grid-template-columns: 1fr 1fr;
     gap: 22px 14px;
   }
+}
+/* Remove gaps between bottom photos */
+.look-grid {
+  display: flex;
+  gap: 0;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+
+.look-grid img {
+  display: block;
+  flex: 0 0 25%;
+  width: 25%;
+  max-width: 25%;
+  margin: 0;
+  border: 0;
 }
