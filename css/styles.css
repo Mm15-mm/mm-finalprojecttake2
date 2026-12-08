@@ -185,9 +185,44 @@ button, input {
 
 /* FIX: Remove tiny white lines between Shop The Look photos */
 
+
+/* HOME PAGE - BOTTOM FOUR PHOTOS */
+
 .shop-look {
-  width: 100%;
-  overflow: hidden;
+    width: 100%;
+    padding-left: 0;
+    padding-right: 0;
+    overflow: hidden;
+}
+
+.look-grid {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0 !important;
+    column-gap: 0 !important;
+    row-gap: 0 !important;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-size: 0;
+    line-height: 0;
+}
+
+.look-grid img {
+    display: block;
+    width: 100%;
+    height: clamp(180px, 31vw, 430px);
+    object-fit: cover;
+    object-position: center;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/* Adjust the first photo */
+.look-grid img:first-child {
+    object-position: 60% center;
+    transform: scale(1.03);
 }
 
 .look-grid {
