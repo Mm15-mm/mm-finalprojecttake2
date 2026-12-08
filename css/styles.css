@@ -185,32 +185,6 @@ button, input {
 
 /* FIX: Remove tiny white lines between Shop The Look photos */
 
-.shop-look {
-  width: 100%;
-  overflow: hidden;
-}
-
-.look-grid {
-  display: grid !important;
-  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
-  gap: 0 !important;
-  width: 100%;
-  overflow: hidden;
-  font-size: 0;
-}
-
-.look-grid img {
-  display: block !important;
-  width: calc(100% + 2px) !important;
-  max-width: none !important;
-  height: clamp(180px, 31vw, 430px);
-  margin: 0 !important;
-  padding: 0 !important;
-  border: 0 !important;
-  object-fit: cover;
-}
-
-
 
 /* ABOUT PAGE */
 
