@@ -185,44 +185,9 @@ button, input {
 
 /* FIX: Remove tiny white lines between Shop The Look photos */
 
-
-/* HOME PAGE - BOTTOM FOUR PHOTOS */
-
 .shop-look {
-    width: 100%;
-    padding-left: 0;
-    padding-right: 0;
-    overflow: hidden;
-}
-
-.look-grid {
-    display: grid !important;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 0 !important;
-    column-gap: 0 !important;
-    row-gap: 0 !important;
-    width: 100%;
-    margin: 0;
-    padding: 0;
-    font-size: 0;
-    line-height: 0;
-}
-
-.look-grid img {
-    display: block;
-    width: 100%;
-    height: clamp(180px, 31vw, 430px);
-    object-fit: cover;
-    object-position: center;
-    margin: 0;
-    padding: 0;
-    border: 0;
-}
-
-/* Adjust the first photo */
-.look-grid img:first-child {
-    object-position: 60% center;
-    transform: scale(1.03);
+  width: 100%;
+  overflow: hidden;
 }
 
 .look-grid {
@@ -754,5 +719,55 @@ button, input {
     filter: grayscale(100%);
     margin: 0;
 }
+
+
+/* FINAL HOME PHOTO STRIP FIX */
+
+.shop-look,
+.shop-look .look-grid {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+}
+
+.shop-look .look-grid {
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 0 !important;
+    column-gap: 0 !important;
+    row-gap: 0 !important;
+    font-size: 0 !important;
+    line-height: 0 !important;
+}
+
+.shop-look .look-grid img {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    height: 31vw !important;
+    min-height: 220px;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    object-fit: cover !important;
+}
+
+/* First photo: fill the left edge */
+.shop-look .look-grid img:first-child {
+    object-position: 65% center !important;
+    transform: scale(1.04);
+}
+
+/* Remove spacing around the photo strip */
+.shop-look {
+    line-height: 0 !important;
+}
+
+.shop-look h2 {
+    line-height: 1.2;
+}
+
 
 
