@@ -366,9 +366,7 @@ button, input {
   font-size: 27px;
   margin: 0 0 22px;
 }
-.product-teasers a:first-child img {
-    transform: scale(1.9);
-}
+
 
 .color-choice {
   display: flex;
@@ -432,6 +430,10 @@ button, input {
 .product-info > p:not(.price) {
   margin: 0 0 12px;
   line-height: 1.4;
+}
+
+.product-teasers a:first-child img {
+    transform: scale(1.9);
 }
 
 .details-list {
