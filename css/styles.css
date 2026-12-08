@@ -186,19 +186,30 @@ button, input {
   margin-bottom: 24px;
 }
 
-.look-grid,
-.about-gallery {
+
+/* HOME BOTTOM PHOTOS - NO GAPS */
+
+.look-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 0;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0 !important;
+  column-gap: 0 !important;
+  row-gap: 0 !important;
   width: 100%;
+  margin: 0;
+  padding: 0;
+  line-height: 0;
 }
 
 .look-grid img {
+  display: block;
   width: 100%;
+  max-width: none;
   height: clamp(180px, 31vw, 430px);
   object-fit: cover;
-  object-position: center;
+  margin: 0;
+  padding: 0;
+  border: 0;
 }
 
 /* ABOUT PAGE */
@@ -686,20 +697,4 @@ button, input {
     gap: 22px 14px;
   }
 }
-/* Remove gaps between bottom photos */
-.look-grid {
-  display: flex;
-  gap: 0;
-  padding: 0;
-  margin: 0;
-  width: 100%;
-}
 
-.look-grid img {
-  display: block;
-  flex: 0 0 25%;
-  width: 25%;
-  max-width: 25%;
-  margin: 0;
-  border: 0;
-}
