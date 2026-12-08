@@ -124,46 +124,55 @@
 
   <h2>Questions & Answers</h2>
 
-  <div class="qa-tabs">
-         <button type="button" class="qa-tab active"
-             onclick="showQATab('questions', this)">
-         Questions
-        </button>
+  <div class="qa-switch">
 
-         <button type="button" class="qa-tab"
-             onclick="showQATab('answers', this)">
-             Answers
-        </button>
-  </div>
+    <!-- TAB CONTROLS -->
+    <input type="radio" name="qa-tabs" id="qa-questions" checked>
+    <label for="qa-questions" class="qa-tab-label">Questions</label>
 
-  <div id="questions" class="qa-panel">
-    <div class="qa-item">
-      <h3>Are the Cora sunglasses lightweight?</h3>
-    </div>
+    <input type="radio" name="qa-tabs" id="qa-answers">
+    <label for="qa-answers" class="qa-tab-label">Answers</label>
 
-    <div class="qa-item">
-      <h3>Do the sunglasses provide UV protection?</h3>
-    </div>
+    <!-- TAB CONTENT -->
+    <div class="qa-panels">
 
-    <div class="qa-item">
-      <h3>Are the Cora sunglasses suitable for everyday wear?</h3>
-    </div>
-  </div>
+      <!-- QUESTIONS TAB -->
+      <div class="qa-content" id="questions">
 
-  <div id="answers" class="qa-panel" hidden>
-    <div class="qa-item">
-      <h3>Are the Cora sunglasses lightweight?</h3>
-      <p>Yes! They are designed to feel comfortable for everyday use.</p>
-    </div>
+        <div class="qa-item">
+          <h3>Are the Cora sunglasses lightweight?</h3>
+        </div>
 
-    <div class="qa-item">
-      <h3>Do the sunglasses provide UV protection?</h3>
-      <p>Please check the product specifications for exact UV protection details.</p>
-    </div>
+        <div class="qa-item">
+          <h3>Do the sunglasses provide UV protection?</h3>
+        </div>
 
-    <div class="qa-item">
-      <h3>Are they suitable for everyday wear?</h3>
-      <p>Yes! Their classic design makes them easy to style every day.</p>
+        <div class="qa-item">
+          <h3>Are the Cora sunglasses suitable for everyday wear?</h3>
+        </div>
+
+      </div>
+
+      <!-- ANSWERS TAB -->
+      <div class="qa-content" id="answers">
+
+        <div class="qa-item">
+          <h3>Are the Cora sunglasses lightweight?</h3>
+          <p>Yes! They are designed to feel comfortable for everyday use.</p>
+        </div>
+
+        <div class="qa-item">
+          <h3>Do the sunglasses provide UV protection?</h3>
+          <p>Please check the product specifications for the exact UV protection details.</p>
+        </div>
+
+        <div class="qa-item">
+          <h3>Are the Cora sunglasses suitable for everyday wear?</h3>
+          <p>Yes! Their classic design makes them easy to style with everyday outfits.</p>
+        </div>
+
+      </div>
+
     </div>
   </div>
 
