@@ -366,6 +366,9 @@ button, input {
   font-size: 27px;
   margin: 0 0 22px;
 }
+.product-teasers a:first-child img {
+    transform: scale(1.9);
+}
 
 .color-choice {
   display: flex;
