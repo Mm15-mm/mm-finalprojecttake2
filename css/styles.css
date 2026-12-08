@@ -790,5 +790,93 @@ button, input {
     outline-offset: 3px;
 }
 
+/* QUESTIONS AND ANSWERS */
+
+.qa-section {
+  width: 100%;
+  margin-top: 28px;
+  padding: 20px;
+  background: #d8d3c9;
+  color: #171512;
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.qa-section h2 {
+  font-size: 27px;
+  font-weight: 400;
+  margin: 0 0 35px;
+}
+
+.qa-switch {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* Hide radio buttons */
+.qa-switch input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Tab labels */
+.qa-tab-label {
+  display: inline-block;
+  padding: 10px 8px 18px;
+  margin-right: 55px;
+  font-size: 19px;
+  color: #858078;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+}
+
+/* Active tab */
+#qa-questions:checked + .qa-tab-label,
+#qa-answers:checked + .qa-tab-label {
+  color: #171512;
+  border-bottom: 2px solid #a9965d;
+}
+
+/* Content area */
+.qa-panels {
+  width: 100%;
+  border-top: 1px solid #bdb5a7;
+  margin-top: 0;
+}
+
+/* Hide both content sections initially */
+.qa-content {
+  display: none;
+}
+
+/* Show Questions when selected */
+#qa-questions:checked ~ .qa-panels #questions {
+  display: block;
+}
+
+/* Show Answers when selected */
+#qa-answers:checked ~ .qa-panels #answers {
+  display: block;
+}
+
+/* Individual questions and answers */
+.qa-item {
+  padding: 25px 0;
+  border-bottom: 1px solid #bdb5a7;
+}
+
+.qa-item h3 {
+  font-size: 19px;
+  font-weight: 400;
+  margin: 0;
+}
+
+.qa-item p {
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #716b60;
+  margin: 12px 0 0;
+}
 
 
